@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+
+# IDE (VS Code)
+.vscode/
+
+# Outputs
+output/
+*.png
+*.jpg
+*.csv
+
+# OS
+.DS_Store
